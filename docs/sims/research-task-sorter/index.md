@@ -1,7 +1,7 @@
 ---
 title: "Research Task Sorter"
 description: 'Sort ten everyday EE research tasks into "AI drafts, you verify", "You decide, AI assists", or "You do directly" and get immediate feedback on each placement.'
-image: /sims/research-task-sorter/research-task-sorter.png
+image: sims/research-task-sorter/research-task-sorter.png
 og:image: /sims/research-task-sorter/research-task-sorter.png
 twitter:image: /sims/research-task-sorter/research-task-sorter.png
 social:

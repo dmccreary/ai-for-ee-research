@@ -1,7 +1,7 @@
 ---
 title: "Desktop Setup"
 description: "Interactive vis-network diagram of the four Week 1 tools — Desktop, GitHub, VS Code, and the Unix shell — and the labeled relationships that connect them."
-image: /sims/desktop-setup/desktop-setup.png
+image: sims/desktop-setup/desktop-setup.png
 og:image: /sims/desktop-setup/desktop-setup.png
 twitter:image: /sims/desktop-setup/desktop-setup.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: AI for EE Research — MicroSims Deck
 description: A talk on AI for research productivity that embeds live MicroSims and interactive posters, shown one slide at a time so the embedded simulations load only when their slide is on screen.
-image: /slides/overview-microsims/thumbnail.png
+image: slides/overview-microsims/thumbnail.png
 og:image: /slides/overview-microsims/thumbnail.png
 hide:
     - toc

@@ -1,7 +1,7 @@
 ---
 title: "From Generative AI to Agent"
 description: "Interactive vis-network MicroSim in which learners explain what each of the three links from generative AI to large language model, AI assistant, and AI agent adds, choosing one capability per link."
-image: /sims/generative-ai-to-agent/generative-ai-to-agent.png
+image: sims/generative-ai-to-agent/generative-ai-to-agent.png
 og:image: /sims/generative-ai-to-agent/generative-ai-to-agent.png
 twitter:image: /sims/generative-ai-to-agent/generative-ai-to-agent.png
 social:

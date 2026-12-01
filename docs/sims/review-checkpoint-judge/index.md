@@ -1,7 +1,7 @@
 ---
 title: "Review Checkpoint Judge"
 description: "Judge whether each of eight agent steps in an analysis workflow needs your review before its output is used, and name the main reason - reversibility, outward effect, or reported result."
-image: /sims/review-checkpoint-judge/review-checkpoint-judge.png
+image: sims/review-checkpoint-judge/review-checkpoint-judge.png
 og:image: /sims/review-checkpoint-judge/review-checkpoint-judge.png
 twitter:image: /sims/review-checkpoint-judge/review-checkpoint-judge.png
 social:

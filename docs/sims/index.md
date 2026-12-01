@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for AI for EE Research"
 description: "A list of all the MicroSims used in the AI for EE Research course"
-image: /sims/research-workflow-handoffs/research-workflow-handoffs.png
+image: sims/research-workflow-handoffs/research-workflow-handoffs.png
 og:image: /sims/research-workflow-handoffs/research-workflow-handoffs.png
 hide:
     toc

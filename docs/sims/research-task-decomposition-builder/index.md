@@ -1,7 +1,7 @@
 ---
 title: "Research Task Decomposition Builder"
 description: 'Select six well-formed subtasks from eight candidates for the goal "Compare the measured and simulated ENOB of two ADC designs" and put them in an order where every prerequisite comes first, with two submissions and feedback on every problem.'
-image: /sims/research-task-decomposition-builder/research-task-decomposition-builder.png
+image: sims/research-task-decomposition-builder/research-task-decomposition-builder.png
 og:image: /sims/research-task-decomposition-builder/research-task-decomposition-builder.png
 twitter:image: /sims/research-task-decomposition-builder/research-task-decomposition-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: AI for EE Research — Book Overview Deck
 description: A 20-slide overview of the AI for EE Research textbook, covering the researcher-as-orchestrator idea, the five parts of the book, and the key takeaways of all 20 chapters.
-image: /slides/overview/thumbnail.png
+image: slides/overview/thumbnail.png
 og:image: /slides/overview/thumbnail.png
 hide:
     - toc

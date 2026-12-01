@@ -1,7 +1,7 @@
 ---
 title: "Agent Knowledge Graph Update Architecture"
 description: "Interactive vis-network MicroSim showing how knowledge updates flow between four levels of agents (researcher, department, college, university), each of which owns its own knowledge graph."
-image: /sims/agent-knowledge-graph-updates/agent-knowledge-graph-updates.png
+image: sims/agent-knowledge-graph-updates/agent-knowledge-graph-updates.png
 og:image: /sims/agent-knowledge-graph-updates/agent-knowledge-graph-updates.png
 twitter:image: /sims/agent-knowledge-graph-updates/agent-knowledge-graph-updates.png
 social:

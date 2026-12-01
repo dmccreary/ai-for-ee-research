@@ -1,7 +1,7 @@
 ---
 title: Projecting AI Task Completion to 2030
 description: Interactive chart of METR's measured AI task-completion time horizons from 2019 to April 2026, with an exponential trend projected to 2030.
-image: /sims/projecting-ai/projecting-ai.png
+image: sims/projecting-ai/projecting-ai.png
 og:image: /sims/projecting-ai/projecting-ai.png
 twitter:image: /sims/projecting-ai/projecting-ai.png
 social:

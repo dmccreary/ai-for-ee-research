@@ -1,7 +1,7 @@
 ---
 title: Research Funnel
 description: A horizontal six-stage funnel that follows research ideas from Research Ideas to Published Paper, naming each gate with its standard research term and showing how many ideas survive.
-image: /sims/research-funnel/research-funnel.png
+image: sims/research-funnel/research-funnel.png
 og:image: /sims/research-funnel/research-funnel.png
 twitter:image: /sims/research-funnel/research-funnel.png
 social:
