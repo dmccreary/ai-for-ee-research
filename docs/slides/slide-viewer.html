@@ -9,8 +9,8 @@
   with many MicroSim iframes only ever has the current slide's iframes alive.
 
   Usage (path is relative to this file, which lives in docs/slides/):
-    slide-viewer.html?input=overview-microsims/slides.md
-    slide-viewer.html?input=overview-microsims/slides.md#slide-5   (deep link)
+    slide-viewer.html?input=overview-microsims/slides.txt
+    slide-viewer.html?input=overview-microsims/slides.txt#slide-5   (deep link)
 
   Slide format: slides are separated by a line containing only `---`
   (outside code fences). If a deck has no `---` separators, it is split on
@@ -20,9 +20,13 @@
   Keys: Right/PageDown/Space = next, Left/PageUp = previous, Home/End,
         C = contents, F = fullscreen, Esc = close contents.
 
-  The markdown is fetched same-origin only. MkDocs does not publish raw .md
-  files, so plugins/copy_slide_sources.py copies docs/slides/**/*.md into the
-  built site.
+  The markdown is fetched same-origin only. Both MkDocs and Zensical treat
+  any `.md` file under docs/ as a page to render, discarding the raw text —
+  so each deck's source is kept as a `.txt` file instead (same markdown
+  content, just a non-page extension), which both builders copy verbatim
+  with no build hook needed. This used to depend on an MkDocs-only
+  `hooks:` entry (`plugins/copy_slide_sources.py`) that Zensical never ran,
+  breaking this fetch in production; that hook has been removed.
 -->
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <style>
@@ -425,7 +429,7 @@
     var url = resolveDeckUrl();
     if (url === null) {
       showMessage('<h2>No deck specified</h2><p>Add a markdown path relative to the <code>slides/</code> folder:</p>' +
-        '<p><code>slide-viewer.html?input=overview-microsims/slides.md</code></p>');
+        '<p><code>slide-viewer.html?input=overview-microsims/slides.txt</code></p>');
       return;
     }
     if (url === false) {

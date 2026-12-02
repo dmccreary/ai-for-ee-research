@@ -12,21 +12,20 @@ site_url: 'https://dmccreary.github.io/ai-for-ee-research/'
 # unsupported under Zensical (ignored wholesale), so this book is built with
 # both builders — see `theme.custom_dir`/`overrides/main.html` below, which
 # is what makes per-page social preview meta tags (og:image/twitter:image)
-# work on both. The hooks that remain here only ever run under MkDocs:
-# - `plugins/copy_slide_sources.py` copies raw `docs/slides/**/*.md` into
-#   the build so the client-side slide viewer can fetch same-origin
-#   unrendered markdown. NOTE: this does NOT run under `zensical build`
-#   (the builder the GitHub Actions deploy workflow uses) since Zensical
-#   never loads `hooks:` at all — the two slide decks under docs/slides/
-#   will not have their raw .md available on the live, Actions-deployed
-#   site until this is reimplemented without `hooks:`. Flagged, not fixed,
-#   as part of the Zensical migration.
+# work on both. The one hook that remains here only ever runs under MkDocs:
 # - `hooks/mkdocs_serve_warning.py` is the sanctioned MkDocs-only guard that
 #   warns on `mkdocs serve` (see that file).
 # `plugins/social_override.py` (the old regex-based og:image/twitter:image
 # injector) has been removed — ported to `overrides/main.html` instead.
+# `plugins/copy_slide_sources.py` (an on_post_build hook that copied raw
+# docs/slides/**/*.md into the build for the client-side slide viewer to
+# fetch) has also been removed: Zensical never runs `hooks:`, so the
+# MicroSims deck's raw markdown was silently missing in production. Fixed
+# by keeping that one deck's source as a `.txt` file instead of `.md`
+# (docs/slides/overview-microsims/slides.txt) — both builders already copy
+# any non-.md file under docs/ verbatim, no hook needed. See
+# docs/slides/slide-viewer.html's own header comment for the full story.
 hooks:
-  - plugins/copy_slide_sources.py
   - hooks/mkdocs_serve_warning.py
 
 # Repository
